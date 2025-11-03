@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom gradient animation for hero text */
+@keyframes gradient-move {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-move 6s ease-in-out infinite;
+}
+
+/* Focus ring for accessibility */
+:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+html, body {
+  width: 100vw;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #f8fafc 0%, #e0f7fa 100%);
+  transition: background 0.4s;
+}
+body.dark-mode {
+  background: linear-gradient(135deg, #ffe0f7 0%, #e0f7fa 100%);
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', 'Arial', sans-serif;
+  background: #f8fafc;
+}
+

@@ -1,0 +1,90 @@
+/* Navbar.module.css */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(90deg, #232526 0%, #2d2d3a 100%);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 2px 12px rgba(44,62,80,0.18);
+  z-index: 100;
+  transition: background 0.4s;
+}
+.navbarDark {
+  background: linear-gradient(90deg, #18181b 0%, #232526 100%);
+  box-shadow: 0 2px 12px rgba(44,62,80,0.28);
+}
+.inner {
+  max-width: 96rem;
+  margin: 0 auto;
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.links {
+  display: flex;
+  gap: 2rem;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+.link {
+  color: #f7cac9;
+  padding: 0.3rem 0.8rem;
+  border-radius: 0.7rem;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+  outline: none;
+  border: none;
+}
+.link:hover, .link:focus {
+  background: #232526;
+  color: #e0f7fa;
+}
+.linkDark {
+  color: #e0f7fa;
+}
+.linkDark:hover, .linkDark:focus {
+  background: #18181b;
+  color: #f7cac9;
+}
+.menuBtn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #f7cac9;
+  cursor: pointer;
+  margin-left: 1rem;
+}
+.menuBtnDark {
+  color: #e0f7fa;
+}
+@media (max-width: 768px) {
+  .links {
+    display: none;
+  }
+  .menuBtn {
+    display: block;
+  }
+}
+.menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #3e2723;
+  box-shadow: 0 2px 12px rgba(44,62,80,0.18);
+  border-radius: 1rem;
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-top: 0.5rem;
+}
+.menuDark {
+  background: #2d1e12;
+  box-shadow: 0 2px 12px rgba(255,215,0,0.12);
+}
+.toggle {
+  margin-left: auto;
+}
